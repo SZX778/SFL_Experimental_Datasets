@@ -1,0 +1,18 @@
+{
+  "clients": 100,
+  "rounds": 5000,
+  "profile_seed": 42,
+  "trace_seed": 43,
+  "straggler_probability": 0.05,
+  "observed_straggler_fraction": 0.04968,
+  "speed_levels": [
+    0.1,
+    0.25,
+    1.0
+  ],
+  "speed_counts": {
+    "0.1": 37,
+    "0.25": 28,
+    "1.0": 35
+  }
+}
